@@ -1,0 +1,8 @@
+conda_env/
+conda_pkgs/
+pip_cache/
+uv_cache/
+logs/
+src/Megatron-LM/.git/
+__pycache__/
+*.pyc

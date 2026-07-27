@@ -1,0 +1,27 @@
+# Local environments and package caches
+**/conda_env/
+**/conda_pkgs/
+**/env/
+**/pip_cache/
+**/uv_cache/
+
+# Runtime data, logs, and credentials
+**/data/
+**/logs/
+**/secrets/
+**/.env
+**/.env.*
+
+# Python and native build products
+**/__pycache__/
+**/*.py[cod]
+**/build/
+**/dist/
+**/*.egg-info/
+**/*.o
+**/*.so
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
